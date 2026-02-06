@@ -53,7 +53,7 @@ const Settings: React.FC<SettingsProps> = ({ onBack, onNavigate }) => {
         <section>
           <h3 className="text-[10px] font-black text-slate-400 uppercase tracking-widest px-1 mb-3">账户设置</h3>
           <div className="bg-white dark:bg-slate-900 rounded-3xl border dark:border-slate-800 overflow-hidden shadow-sm">
-            <button 
+            <button
               onClick={() => onNavigate(AppScreen.EDIT_PROFILE)}
               className="w-full flex items-center justify-between p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors border-b dark:border-slate-800"
             >
@@ -63,7 +63,7 @@ const Settings: React.FC<SettingsProps> = ({ onBack, onNavigate }) => {
               </div>
               <span className="material-symbols-outlined text-slate-300">chevron_right</span>
             </button>
-            <button 
+            <button
               onClick={() => onNavigate(AppScreen.ACCOUNT_SECURITY)}
               className="w-full flex items-center justify-between p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors"
             >
@@ -85,7 +85,7 @@ const Settings: React.FC<SettingsProps> = ({ onBack, onNavigate }) => {
                 <span className="material-symbols-outlined text-slate-400">dark_mode</span>
                 <span className="text-sm font-bold">深色模式</span>
               </div>
-              <button 
+              <button
                 onClick={toggleDarkMode}
                 className={`w-12 h-6 rounded-full p-1 transition-colors duration-300 flex items-center ${isDarkMode ? 'bg-primary' : 'bg-slate-200 dark:bg-slate-700'}`}
               >
@@ -97,14 +97,14 @@ const Settings: React.FC<SettingsProps> = ({ onBack, onNavigate }) => {
                 <span className="material-symbols-outlined text-slate-400">notifications_active</span>
                 <span className="text-sm font-bold">消息通知</span>
               </div>
-              <button 
+              <button
                 onClick={() => setNotifications(!notifications)}
                 className={`w-12 h-6 rounded-full p-1 transition-colors duration-300 flex items-center ${notifications ? 'bg-primary' : 'bg-slate-200 dark:bg-slate-700'}`}
               >
                 <div className={`size-4 bg-white rounded-full shadow-sm transform transition-transform duration-300 ${notifications ? 'translate-x-6' : 'translate-x-0'}`} />
               </button>
             </div>
-            <button 
+            <button
               onClick={handleClearCache}
               className="w-full flex items-center justify-between p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors"
             >
@@ -121,14 +121,14 @@ const Settings: React.FC<SettingsProps> = ({ onBack, onNavigate }) => {
         <section>
           <h3 className="text-[10px] font-black text-slate-400 uppercase tracking-widest px-1 mb-3">关于 ToyJoy</h3>
           <div className="bg-white dark:bg-slate-900 rounded-3xl border dark:border-slate-800 overflow-hidden shadow-sm">
-            <button 
+            <button
               onClick={() => onNavigate(AppScreen.AGREEMENTS, 'service')}
               className="w-full flex items-center justify-between p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors border-b dark:border-slate-800"
             >
               <span className="text-sm font-bold">用户服务协议</span>
               <span className="material-symbols-outlined text-slate-300 text-lg">open_in_new</span>
             </button>
-            <button 
+            <button
               onClick={() => onNavigate(AppScreen.AGREEMENTS, 'privacy')}
               className="w-full flex items-center justify-between p-4 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors border-b dark:border-slate-800"
             >
@@ -142,19 +142,9 @@ const Settings: React.FC<SettingsProps> = ({ onBack, onNavigate }) => {
           </div>
         </section>
 
-        {/* Logout */}
-        <div className="pt-4 pb-12">
-          <button 
-            onClick={handleLogout}
-            className="w-full h-14 rounded-2xl bg-rose-50 dark:bg-rose-950/30 text-rose-500 font-bold text-sm active:scale-95 transition-all flex items-center justify-center gap-2 border border-rose-100 dark:border-rose-900/50"
-          >
-            <span className="material-symbols-outlined">logout</span>
-            退出当前账号
-          </button>
-          <p className="text-[10px] text-slate-400 text-center mt-6 uppercase tracking-widest font-bold">
-            Made with ❤️ for children's growth
-          </p>
-        </div>
+        <p className="text-[10px] text-slate-400 text-center mt-6 uppercase tracking-widest font-bold">
+          Made with ❤️ for children's growth
+        </p>
       </div>
     </div>
   );

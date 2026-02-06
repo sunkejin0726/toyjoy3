@@ -179,12 +179,6 @@ const App: React.FC = () => {
         return (
           <Welcome
             onStart={() => setCurrentScreen(AppScreen.HOME)}
-            onLoginSuccess={(userData, points) => {
-              setUser(userData);
-              setPoints(points);
-              // 触发一次玩具刷新以更新收藏状态
-              refreshToys();
-            }}
           />
         );
       case AppScreen.HOME:
