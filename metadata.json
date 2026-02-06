@@ -1,0 +1,8 @@
+{
+  "name": "ToyJoy - Premium Toy Rental",
+  "description": "A high-end toy rental platform allowing parents to rent educational and fun toys for their children, featuring AI-powered toy recommendations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
